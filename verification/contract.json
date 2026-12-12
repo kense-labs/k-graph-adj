@@ -1,0 +1,8 @@
+{
+  "scope": "最多 64 个整数节点的有向图，拒绝重复边，支持删除和广度优先可达性查询。",
+  "domain": "四节点的全部源目标含相邻越界，重复插入与删除。",
+  "mutant": [
+    "    if g.n > 64 || a < 0 || b < 0 || a >= g.n || b >= g.n || g.edges[a][b] { return false; }",
+    "    if g.n > 64 || a < 0 || b < 0 || a >= g.n || b + 1 >= g.n || g.edges[a][b] { return false; }"
+  ]
+}
